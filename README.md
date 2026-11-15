@@ -1,6 +1,6 @@
 # Merhaba
 
-Tam zamanlı **Business Analyst** olarak çalışıyorum. Bankacılık, sigortacılık ve leasing sistemleri projelerinde
+Tam zamanlı **Business Analyst** olarak çalışıyorum. Bankacılık ve leasing sistemleri projelerinde
 aktif rol alıyorum: gereksinim analizi, süreç modelleme, iş ve teknik ekipler arasında köprü.
 
 Bu hesapta odağım **AI agent mimarileri** ve **multi-agent sistemler**: bir orchestrator'ın uzman agent'lara iş
