@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/berkcan-arman/"><b>LinkedIn</b></a>
 </p>
 
-I turn business-analysis habits (clear requirements, process maps, acceptance criteria) into multi-agent setups for Claude Code.
+I turn business-analysis habits (clear requirements, process maps, acceptance criteria) into multi-agent setups for AI.
 One orchestrator, specialist agents with their own memory, and guardrails written as code.
 
 ## What I work on
@@ -62,18 +62,15 @@ One orchestrator, specialist agents with their own memory, and guardrails writte
   </tr>
 </table>
 
-## On the workbench
-
-- **Lifestyle app:** a mobile app that tracks daily routines with cards, a day timeline and a routine score (Expo, React Native). In development, private for now.
 
 ## 🇹🇷 Hakkımda
 
-İş analistiyim. Boş zamanımda Claude Code ile çok ajanlı sistemler kuruyorum: tek bir orkestratör, kendi hafızası olan uzman ajanlar ve kodla korunan kurallar. Buradaki depolar bu çalışmanın açık kısmı.
+İş analistiyim. Boş zamanımda dil modelleri ile çok ajanlı sistemler ve akışlar kuruyorum: tek bir orkestratör, kendi hafızası olan uzman ajanlar ve kodla korunan kurallar. Buradaki depolar bu çalışmanın açık kısmı.
 
 ## 📫 Contact
 
 Best reached on [LinkedIn](https://www.linkedin.com/in/berkcan-arman/). Issues and pull requests on the repositories are welcome.
-
+Gmail: berkcanarmann@gmail.com
 ---
 
 <p align="center">
