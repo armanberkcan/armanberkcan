@@ -65,13 +65,13 @@ One orchestrator, specialist agents with their own memory, and guardrails writte
 
 ## 🇹🇷 Hakkımda
 
-İş analistiyim. Boş zamanımda dil modelleri ile çok ajanlı sistemler ve akışlar kuruyorum: tek bir orkestratör, kendi hafızası olan uzman ajanlar ve kodla korunan kurallar. Buradaki depolar bu çalışmanın açık kısmı.
+Tam zamanlı İş Analistiyim. Boş zamanımda dil modelleri ile çok ajanlı sistemler ve akışlar kuruyorum: tek bir orkestratör, kendi hafızası olan uzman ajanlar ve kodla korunan kurallar. Buradaki depolar bu çalışmanın açık kısmı.
 
 ## 📫 Contact
 
 Best reached on [LinkedIn](https://www.linkedin.com/in/berkcan-arman/). Issues and pull requests on the repositories are welcome.
 
-Gmail: berkcanarmann@gmail.com
+📧: berkcanarmann@gmail.com
 ---
 
 <p align="center">
