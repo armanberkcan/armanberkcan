@@ -70,6 +70,7 @@ One orchestrator, specialist agents with their own memory, and guardrails writte
 ## 📫 Contact
 
 Best reached on [LinkedIn](https://www.linkedin.com/in/berkcan-arman/). Issues and pull requests on the repositories are welcome.
+
 Gmail: berkcanarmann@gmail.com
 ---
 
