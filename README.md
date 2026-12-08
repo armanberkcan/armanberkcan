@@ -1,6 +1,6 @@
 # Hi, I'm Berkcan 👋
 
-**Business Analyst · building AI agent systems**
+**Business Analyst · Building AI Agent Systems**
 
 <p>
   <a href="https://github.com/armanberkcan"><b>GitHub</b></a> &nbsp; / &nbsp;
