@@ -12,7 +12,7 @@ One orchestrator, specialist agents with their own memory, and guardrails writte
 
 ## What I work on
 
-- 🧭 **Agent architecture:** one orchestrator, specialist sub-agents, no agent-to-agent calls
+- 🧭 **Agent architecture:** one orchestrator, specialist sub-agents, agent-to-agent calls
 - 🧠 **Agent memory:** per-agent `lessons.md` and skill recipes, audited weekly through git
 - 🛡️ **Guardrails as code:** Python hooks, pre-commit secret scanning (gitleaks), fresh-context security and QA reviews
 - 🎬 **Video automation:** HTML/GSAP scenes rendered to vertical MP4 with Node.js, Playwright and ffmpeg
